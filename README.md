@@ -6,18 +6,18 @@ Deskripsi
 Hospital Queue Priority adalah platform manajemen antrean rumah sakit yang membantu mengoptimalkan alur pelayanan pasien melalui sistem prioritas otomatis. Aplikasi ini memungkinkan pencatatan data pasien, pengelolaan antrean berdasarkan kategori prioritas, pemantauan status antrean secara langsung, serta penyajian informasi yang transparan kepada petugas dan pasien. Dengan sistem ini, waktu tunggu dapat dikurangi, efisiensi pelayanan meningkat, dan pengalaman pasien menjadi lebih baik.
 
 
-Tujuan Pengembangan
--Meningkatkan efisiensi proses pelayanan pasien.
--Mengurangi waktu tunggu antrean.
--Memprioritaskan pasien berdasarkan tingkat urgensi atau kondisi kesehatan.
--Membantu tenaga kesehatan dalam mengelola alur pasien secara lebih terstruktur.
--Meningkatkan kualitas pelayanan dan kepuasan pasien.
+Tujuan Pengembangan:
+1.Meningkatkan efisiensi proses pelayanan pasien.
+2.Mengurangi waktu tunggu antrean.
+3.Memprioritaskan pasien berdasarkan tingkat urgensi atau kondisi kesehatan.
+4.Membantu tenaga kesehatan dalam mengelola alur pasien secara lebih terstruktur.
+5.Meningkatkan kualitas pelayanan dan kepuasan pasien.
 
 
-Fitur Utama 
--Registrasi dan pencatatan data pasien.
--Sistem penentuan prioritas pasien.
--Monitoring antrean secara real-time.
--Dashboard petugas untuk mengelola antrean.
--Estimasi waktu tunggu pasien.
--Riwayat pelayanan dan statistik antrean.
+Fitur Utama: 
+1.Registrasi dan pencatatan data pasien.
+2.Sistem penentuan prioritas pasien.
+3.Monitoring antrean secara real-time.
+4.Dashboard petugas untuk mengelola antrean.
+5.Estimasi waktu tunggu pasien.
+6.Riwayat pelayanan dan statistik antrean.
